@@ -1,79 +1,18 @@
 # Latest Seminar
 
+February 18 (Thu.), 2027, 16:00-17:30
 
-## Regional Complexity Workshop (RCW)
+香川大学幸町南キャンパス・又信記念館1階・特別講義室（[キャンパスマップ](https://www.kagawa-u.ac.jp/access/saiwai/)の21番）
 
-日時：2026年11月9日（月）10:00〜18:00（午前は自由討論）、10日（火）9:10〜12:00
-場所：国際高等研究所（京都府木津川市）
-世話人：藤嶋翔太（一橋大学）、青木高明（滋賀大学）、藤原直哉（東北大学）、高山雄貴（東京科学大学）
+セミナー後に懇親会を予定（参加を希望される方は2月8日（月）までに下記連絡先へメールでお申し込みください）
 
-Regional Complexity Workshop (RCW) は、地域・都市・交通・空間経済を対象とした理論・実証・シミュレーション研究の交流を目的とするワークショップです。
+**中川 万理子 氏 Mariko Nakagawa** (Hitotsubashi University)
 
-近年、地域・都市・交通・空間経済学の分野では、因果推論を用いた実証研究を議論する機会は数多く存在します。一方で、理論モデル、構造モデル、ネットワーク科学、エージェントベースモデルなど、数理的アプローチを中心とする研究者が集中的に議論できる場は必ずしも多くありません。本ワークショップでは、そのような研究者が分野横断的に議論し、新たな共同研究や方法論の発展につながる研究コミュニティの形成を目指します。
+**Foreign-Native Wage Differentials and the Role of Visa Regime in Japan: Evidence from the Linked Employer-Employee Data, 2020-2023 (with Yuki Hashimoto, Ryo Kambayashi, Masao Manjome, Chiaki Moriguchi, and Yasutaka Saeki)**
 
-経済学、交通工学、物理学、情報科学などの境界領域を含め、地域・都市・交通・空間システムの構造やダイナミクスを理解するための研究を広く募集します。理論研究を中心としますが、構造推定やシミュレーション、ネットワーク分析、理論的基盤を持つ実証研究なども歓迎します。
+Abstract: Using newly available linked employer-employee data, we investigate foreign-native wage differentials in Japan. Our contribution is twofold: first, we benchmark Japan against Western countries by following Hermansen et al. (2025)'s method; second, we exploit Japan's tightly structured visa regime to analyze how immigration policy shapes the economic integration of foreign workers. We find that the raw foreign-native wage gap of 28% shrinks to 16% after controlling for employee attributes, and disappears entirely when accounting for workplace characteristics. Compared to the West, across-firm sorting and within-firm task segregation—rather than occupational segregation—plays a greater role in Japan. Moreover, while patterns of wage convergence vary starkly by visa category, foreign wage disadvantage becomes negligible in all visa categories once all factors are controlled. Our results reveal highly segmented labor market in Japan where employee and work-place attributes differ sharply not only between native and foreign workers, but also among foreign workers across visa categories. We argue that Japan's demand-driven visa regime facilitates near complete wage convergence, albeit at the cost of substantial labor market segmentation.
 
-募集トピック（例）
-* 都市・地域・交通・空間経済学
-* ネットワーク科学・複雑系
-* ゲーム理論・数理最適化・構造モデル
-* エージェントベースモデル・シミュレーション
-* 地域・都市システムに関する理論・数理・計算手法
-
-完成論文だけでなく、進行中の研究やアイデア段階の研究発表も歓迎します。研究内容をブラッシュアップするための議論の場として活用していただければ幸いです。
-
-## Program
-
-各発表は、発表30分・質疑応答10分です。
-
-### 11月9日（月）
-
-- 10:00-12:00 自由討論（任意参加）
-- 13:00-13:10 オープニング（藤嶋翔太）
-
-セッション1 施設・店舗配置と中心地形成（司会：青木高明）
-- 13:10-13:50 施設配置問題と動学的不整合：空間均衡状態における最適配置の存在について（甲川輝流、筑波大学）
-- 13:50-14:30 Pottsモデルの逆問題を通じた小売店の業種間相互作用の推定（田嶋廉、東京大学）
-- 14:30-15:10 ゲーム理論を用いた自治体間連携の有効性の検証とあるべき姿の解明（中野孝徳、埼玉大学）
-- 15:10-15:50 散逸系モデルによる都市内中心地の階層形成（紀伊雅敦、大阪大学）
-
-15:50-16:00 休憩
-
-セッション2 交通（司会：高山雄貴）
-- 16:00-16:40 確率的ボトルネックモデルにおける出発時刻分布の定常分布（藤原直哉、東北大学）
-- 16:40-17:20 Bottleneck Model with Atomic Vehicles: Queue Replacement Principle and Decentralized Adjustment to Equilibrium（酒井高良、東京科学大学）
-- 17:20-18:00 Estimating Rail Commuter Preferences under Endogenous Crowding: A Population Game Approach to Train Choice in Tokyo（松本涼佑、鉄道総合技術研究所・一橋大学院）
-
-### 11月10日（火）
-
-セッション3 構造推定・空間経済（司会：藤原直哉）
-- 9:10-9:50 動学的数量空間モデル(D-QSM)の推定とインフラ政策の便益評価（伊藤晴人、東京大学）
-- 9:50-10:30 Structural Estimation of Spatial Equilibrium Models: A Nonlinear Extension of Spatial Autoregressive Models（瀬木俊輔、神戸大学）
-- 10:30-11:10 将来予見的な移住と集積形成（大澤実、京都大学）
-- 11:10-11:50 An Equilibrium Analysis on China's Higher Education Market under Admission Uncertainty（覃雷・湯習文、新潟県立大学・武蔵大学）
-
-- 11:50-12:00 クロージング（藤嶋翔太）
-
-## Call for papers（発表・聴講の申込みは終了しました）
-
-参加申込み
-発表・聴講ともに、以下の Google Forms よりお申し込みください。
-https://forms.gle/S3HpSfxU8pH7VHGF7
-
-発表希望者は、発表タイトル、著者・所属、および論文（Working Paper を含む）または Extended Abstract（2ページ程度）をご提出ください。
-発表申込締切：2026年9月26日（金）
-提出いただいた論文および Extended Abstract は、本ワークショップにおける議論を目的として、参加者にのみ共有します。
-旅費の補助が可能な場合がありますので、学生・ポスドク・若手研究者の応募を歓迎します。
-
-聴講のみをご希望の方も、上記フォームより参加登録をお願いします。
-聴講申込締切：2026年10月30日（金）
-※定員に達し次第、受付を終了します。
-
-皆様のご発表・ご参加を心よりお待ちしております。
-どうぞよろしくお願いいたします。
-
-
-
+[IZA Discussion Paper No. 18762](https://www.iza.org/publications/dp/18762)
 
 ---
 
